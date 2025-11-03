@@ -1,4 +1,4 @@
-pyrofork==2.3.44
+pyrotgfork
 tgcrypto
 pytz==2023.3
 python-dotenv
